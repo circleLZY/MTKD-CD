@@ -4,14 +4,22 @@
 Official implementation for the paper **[JL1-CD: A New Benchmark for Remote Sensing Change Detection and a Robust Multi-Teacher Knowledge Distillation Framework](https://arxiv.org/pdf/2502.13407)**. This code is built upon the [OpenCD toolbox](https://github.com/likyoo/open-cd).
 
 ## News
-- **2/23/2025** - JL1-CD dataset has been open-sourced.
+  - **6/30/2026** - JL1-CC & JL1-QA datasets have been open-sourced.
+  - **2/23/2025** - JL1-CD dataset has been open-sourced.
 
 ## Dataset
+
+### JL1-CD
 The JL1-CD dataset is now publicly available. You can download the dataset from:
 
 - [Google Drive](https://drive.google.com/drive/folders/1ELoqx7J3GrEFMX5_rRynMjW9-Poxz3Uu?usp=sharing)
 - [Baidu Disk](https://pan.baidu.com/s/1_vcO4c5DM5LDuOqLwLrWJg?pwd=5byn)
 - [Hugging Face](https://huggingface.co/datasets/circleLZY/JL1-CD)
+
+### JL1-CC & JL1-QA
+Built upon JL1-CD, JL1-CC provides 17,021 quality-verified change captions and JL1-QA provides 20,060 question–answer pairs across eight question types. Download:
+- [Google Drive](https://drive.google.com/file/d/1T4uiZ5Z_KQlVbffvKu4ymBK5IrwsPR3q/view?usp=sharing)
+
 ## Usage
 
 ### Install
@@ -80,13 +88,20 @@ You can download checkpoint files from:
 
 ## Citation
 
-If you find the JL1-CD dataset or our work useful in your research, please consider citing our paper:
+If you find JL1-CD, JL1-CC, or JL1-QA useful in your research, please consider citing our papers:
 
 ```bibtex
-@article{liu2025jl1,
-  title={JL1-CD: A New Benchmark for Remote Sensing Change Detection and a Robust Multi-Teacher Knowledge Distillation Framework},
+@article{liu2026jl1cd,
+  title={JL1-CD: A New Benchmark and a Robust Multi-Teacher Knowledge Distillation Framework for Remote Sensing Change Detection},
   author={Liu, Ziyuan and Zhu, Ruifei and Gao, Long and Zhou, Yuanxiu and Ma, Jingyu and Gu, Yuantao},
-  journal={arXiv preprint arXiv:2502.13407},
-  year={2025}
+  journal={IEEE Transactions on Instrumentation and Measurement},
+  year={2026},
+  publisher={IEEE}
 }
-```
+
+@article{liu2026jl1ccqa,
+  title={JL1-CC\&QA: Extending the JL1-CD Benchmark with Change Captioning and Question Answering},
+  author={Liu, Ziyuan and Zhu, Ruifei and Ma, Ouqiao and Gu, Yuantao},
+  journal={arXiv preprint arXiv:2606.31745},
+  year={2026}
+}
